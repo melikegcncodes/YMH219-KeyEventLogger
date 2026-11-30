@@ -3,6 +3,18 @@
 Windows Forms ile geliştirilmiş bir klavye olayları uygulamasıdır.
 Kendi penceresi odaktayken basılan tuşların adını ve zamanını gösterir.
 
+## Derlenmiş Release sürümü
+
+**v1.0.0 · Windows · AnyCPU**: [Derlenmiş Release ZIP’ini indir](https://github.com/melikegcncodes/YMH219-KeyEventLogger/releases/download/v1.0.0/YMH219-KeyEventLogger-Release-Windows-AnyCPU.zip).
+
+1. ZIP dosyasının tamamını bir klasöre çıkarın.
+2. İçindeki `KeyEventLogger.exe` dosyasını çalıştırın.
+3. EXE ile birlikte gelen `.config`, DLL ve varsa `Models` klasörünü aynı dosya düzeninde tutun.
+
+Gereksinimler: Windows ve **.NET Framework 4.7.2** veya uyumlu daha yeni sürümü. Hazır paketi çalıştırmak için Visual Studio kurulumu gerekmez.
+
+[Sürüm ayrıntıları ve SHA-256 doğrulama dosyası](https://github.com/melikegcncodes/YMH219-KeyEventLogger/releases/tag/v1.0.0).
+
 ## Kullanılan teknolojiler ve bağımlılıklar
 
 - C#
